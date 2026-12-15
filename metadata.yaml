@@ -1,6 +1,5 @@
 homepage: "https://consent.rivil.app"
 documentation: "https://docs.rivil.app"
 versions:
-  # sha: de completat la publicarea în Community Template Gallery (SHA-ul commit-ului)
-  - sha: ""
+  - sha: "34846b37affdc57aeb74995e85f00c12cb9cc107"
     changeNotes: "First version: default consent state at Consent Initialization and banner loader."
